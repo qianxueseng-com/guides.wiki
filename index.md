@@ -1,5 +1,5 @@
 # 首页
 
 ## 文件列表
-- [how-to-git](How to git)
+- [How to git](how-to-git)
 - [index](index)
