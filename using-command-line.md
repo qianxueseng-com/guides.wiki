@@ -1,1 +1,1 @@
-# how to use command line
+# using command line
