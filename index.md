@@ -4,8 +4,13 @@
 
 欢迎参与编辑我们的[笔记所在的wiki](//github.com/qianxueseng-com/guides/wiki/index)。
 
+
 ## 严重施工中，临时文件列表
 - [how to git](how-to-git)
 - [front end engineering blogs](front-end-engineering-blogs)
-- [how to prepare for phone interview](how-to-prepare-for-phone-interview)
-- [how to use command line](how-to-use-command-line)
+- [preparing for phone interview](preparing-for-phone-interview)
+- [using command line](using-command-line)
+- [using git](using-git)
+
+## 指导原则
+* 像读者文摘一样，不一定要原创，但务必注明出处。如果有版权问题，请和我们联系。
