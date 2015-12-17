@@ -5,3 +5,5 @@
 ## 严重施工中，临时文件列表
 - [how to git](how-to-git)
 - [front end engineering blogs](front-end-engineering-blogs)
+
+## 想贡献笔记的人请来[这里](https://github.com/qianxueseng-com/guides/wiki)
