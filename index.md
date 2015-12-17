@@ -7,3 +7,5 @@
 ## 严重施工中，临时文件列表
 - [how to git](how-to-git)
 - [front end engineering blogs](front-end-engineering-blogs)
+- [how to prepare for phone interview](how-to-prepare-for-phone-interview)
+- [how to use command line](how-to-use-command-line)
