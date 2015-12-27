@@ -11,6 +11,7 @@
 - [preparing for phone interview](preparing-for-phone-interview)
 - [using command line](using-command-line)
 - [using git](using-git)
+- [linting React with ESLint and Atom](linting-react-with-eslint-and-atom)
 
 ## 指导原则
 * 像读者文摘一样，不一定要原创，但务必注明出处。如果有版权问题，请和我们联系。
