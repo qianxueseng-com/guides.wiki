@@ -1,1 +1,1 @@
-# linting react with eslint and atom
+# linting React with ESLint and Atom
