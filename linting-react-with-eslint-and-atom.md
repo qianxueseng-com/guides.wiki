@@ -77,3 +77,4 @@ module.exports = {
 ```
 
 ### 用了linting，再回头看的那段质量不高的React代码：
+![linting_jsx_after_react_support](https://cloud.githubusercontent.com/assets/806173/12012497/d3f10b12-acac-11e5-8f24-74436accc7f0.png)
