@@ -52,6 +52,7 @@ module.exports = AppView;
 ```
 
 ### 不用linting时的质量不高的React代码
+![linting_jsx_after](https://cloud.githubusercontent.com/assets/806173/12012482/3ff582ae-acab-11e5-8fb0-8a4bfd611c7b.png)
 
 ### 4. 为了支持React/JSX，还需要一个[ESLint的React插件](https://github.com/yannickcr/eslint-plugin-react):
 ```
@@ -76,4 +77,3 @@ module.exports = {
 ```
 
 ### 用了linting，再回头看的那段质量不高的React代码：
-![linting_jsx_after](https://cloud.githubusercontent.com/assets/806173/12012482/3ff582ae-acab-11e5-8fb0-8a4bfd611c7b.png)
