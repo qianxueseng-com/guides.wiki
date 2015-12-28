@@ -29,10 +29,10 @@ npm install eslint --save-dev
 # 现在有一个新的文件.eslintrc.js已经创建完毕了
 ```
 
-### 没用linting之前Atom是这样显示的：
+### 不支持React/JSX的时候，Atom是这样显示的：
 ![linting_js_before](https://cloud.githubusercontent.com/assets/806173/12012481/3fe866f0-acab-11e5-9ced-90eb6f722261.png)
 
-### 用了linting之后Atom是这样显示的：
+### 支持React/JSX的时候之后Atom是这样显示的：
 ![linting_js_after](https://cloud.githubusercontent.com/assets/806173/12012480/3fd509f2-acab-11e5-82c4-d048a5af701c.png)
 
 
