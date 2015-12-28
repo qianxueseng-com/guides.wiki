@@ -10,9 +10,6 @@ AppView = {
 module.exports = AppView;
 ```
 
-### 没用linting
-![linting_js_before](https://cloud.githubusercontent.com/assets/806173/12012481/3fe866f0-acab-11e5-9ced-90eb6f722261.png)
-
 ## 如何一步一步的在Atom上配置好ESLint
 ### 1. 在Atom编辑器里面，先装两个基本的Atom插件:
 - https://atom.io/packages/linter
@@ -32,8 +29,12 @@ npm install eslint --save-dev
 # 现在有一个新的文件.eslintrc.js已经创建完毕了
 ```
 
-### 用了linting，再回头看我们开始的那段质量不高的代码：
+### 没用linting之前Atom是这样显示的：
+![linting_js_before](https://cloud.githubusercontent.com/assets/806173/12012481/3fe866f0-acab-11e5-9ced-90eb6f722261.png)
+
+### 用了linting之后Atom是这样显示的：
 ![linting_js_after](https://cloud.githubusercontent.com/assets/806173/12012480/3fd509f2-acab-11e5-82c4-d048a5af701c.png)
+
 
 ## 以下部分仅为支持React/JSX
 ### 一段质量不高的React代码
@@ -52,15 +53,16 @@ var AppView = React.createClass({
 module.exports = AppView;
 ```
 
-### 不用linting时的质量不高的React代码
-![linting_jsx_after](https://cloud.githubusercontent.com/assets/806173/12012482/3ff582ae-acab-11e5-8fb0-8a4bfd611c7b.png)
 
-### 4. 为了支持React/JSX，还需要一个[ESLint的React插件](https://github.com/yannickcr/eslint-plugin-react):
+### 4. 为了支持React/JSX，首先需要一个Atom的React插件
+- https://atom.io/packages/react
+
+### 5. 为了支持React/JSX，其次还需要一个[ESLint的React插件](https://github.com/yannickcr/eslint-plugin-react):
 ```
 npm install eslint-plugin-react --save-dev
 ```
 
-### 5. 配置ESLint的React插件，.eslintrc.js的全文如下：
+### 6. 配置ESLint的React插件，.eslintrc.js的全文如下：
 ```
 module.exports = {
   extends: 'google',
@@ -77,7 +79,10 @@ module.exports = {
 };
 ```
 
-### 用了linting，再回头看的那段质量不高的React代码：
+### 没用linting之前Atom是这样显示的：
+![linting_jsx_after](https://cloud.githubusercontent.com/assets/806173/12012482/3ff582ae-acab-11e5-8fb0-8a4bfd611c7b.png)
+
+### 用了linting之后Atom是这样显示的：
 ![linting_jsx_after_react_support](https://cloud.githubusercontent.com/assets/806173/12012497/d3f10b12-acac-11e5-8f24-74436accc7f0.png)
 
 ### 参考文献：
