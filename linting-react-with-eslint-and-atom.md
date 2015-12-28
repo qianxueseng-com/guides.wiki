@@ -79,3 +79,9 @@ module.exports = {
 
 ### 用了linting，再回头看的那段质量不高的React代码：
 ![linting_jsx_after_react_support](https://cloud.githubusercontent.com/assets/806173/12012497/d3f10b12-acac-11e5-8f24-74436accc7f0.png)
+
+### 参考文献：
+- http://devnull.guru/get-started-with-eslint/
+- http://blog.blairvanderhoof.com/post/115912485490/linting-support-for-react-in-atom
+- http://pem-musing.blogspot.com/2015/09/configure-eslint-globally-for-meteor-12.html
+- http://timhordern.com/react-linting-with-eslint-jest-and-grunt/
