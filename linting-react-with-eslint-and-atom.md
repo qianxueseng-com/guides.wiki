@@ -85,6 +85,9 @@ module.exports = {
 ### 用了linting之后Atom是这样显示的：
 ![linting_jsx_after_react_support](https://cloud.githubusercontent.com/assets/806173/12012497/d3f10b12-acac-11e5-8f24-74436accc7f0.png)
 
+### 配置好的Repo在这里：
+- https://github.com/qianxueseng-com/linting-with-eslint-and-atom
+
 ### 参考文献：
 - http://devnull.guru/get-started-with-eslint/
 - http://blog.blairvanderhoof.com/post/115912485490/linting-support-for-react-in-atom
