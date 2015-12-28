@@ -9,6 +9,7 @@ AppView = {
 
 module.exports = AppView;
 ```
+
 ### 没用linting
 ![linting_js_before](https://cloud.githubusercontent.com/assets/806173/12012481/3fe866f0-acab-11e5-9ced-90eb6f722261.png)
 
