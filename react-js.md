@@ -6,3 +6,7 @@
 * 再看react router的例子 [React Router](https://github.com/rackt/react-router)
 * 再看redux的例子 [React Redux](https://github.com/rackt/redux)
 * 可以去写项目了
+
+### References:
+- http://ryanclark.me/getting-started-with-react/
+- http://tylermcginnis.com/reactjs-tutorial-a-comprehensive-guide-to-building-apps-with-react/
