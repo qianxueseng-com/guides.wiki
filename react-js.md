@@ -7,6 +7,9 @@
 * 再看redux的例子 [React Redux](https://github.com/rackt/redux)
 * 可以去写项目了
 
+## 练习一，最基本的配置，包括把jsx变成正常的js等等：
+- [using-webpack-with-react-jsx-babel-es6-and-sass](./using-webpack-with-react-jsx-babel-es6-and-sass)
+
 ### References:
 - http://ryanclark.me/getting-started-with-react/
 - http://tylermcginnis.com/reactjs-tutorial-a-comprehensive-guide-to-building-apps-with-react/
