@@ -1,5 +1,6 @@
 # Using Webpack with React/JSX, Babel/ES6 and SASS
 
+## Repo is [here](https://github.com/qianxueseng-com/react-jsx-es6-babel6-sass-images-boilerplate)
 ### webpack.config.js
 ```
 module.exports = {
