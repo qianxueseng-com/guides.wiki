@@ -1,8 +1,9 @@
 # linting React with ESLint and Atom
 
-## 视频临时在[Vimeo](https://vimeo.com/150222817)上，正在搬去腾讯云的路上
+### 备注
+- 视频临时在[Vimeo](https://vimeo.com/150222817)上，正在搬去腾讯云的路上
+- 为什么要linting?因为可以减少错误。
 
-## 为什么要linting?因为可以减少错误。
 ### 一段质量不高的代码
 ```
 AppView = {
