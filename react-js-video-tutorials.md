@@ -11,5 +11,7 @@
 ### 笔记链接
 - [linting-react-with-eslint-and-atom](./linting-react-with-eslint-and-atom)
 
+### 视频链接
+
 ### 更多读物
 - [官方的教程](https://facebook.github.io/react/docs/tutorial.html)
