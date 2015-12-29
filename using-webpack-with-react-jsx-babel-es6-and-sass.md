@@ -29,11 +29,8 @@ module.exports = {
         test: /\.jsx?$/,
         exclude: /node_modules/,
         loaders: [
-          'babel'
-        ],
-        query: {
-          presets: ['es2015', 'react', 'stage-0']
-        }
+          'babel?presets[]=stage-0,presets[]=react,presets[]=es2015'
+        ]
       },
 
       // load CSS
@@ -68,7 +65,6 @@ module.exports = {
     ]
   }
 };
-
 ```
 
 ### Relevant part in package.json
@@ -80,7 +76,7 @@ module.exports = {
     "web-server": "http-server -p 3000 .",
     "start": "npm run webpack-server & npm run web-server"
   },
-  "devDependencies": {
+"devDependencies": {
     "babel-core": "^6.3.21",
     "babel-loader": "^6.2.0",
     "babel-preset-es2015": "^6.3.13",
@@ -90,6 +86,7 @@ module.exports = {
     "eslint": "^1.10.3",
     "eslint-config-google": "^0.3.0",
     "eslint-plugin-react": "^3.13.1",
+    "file-loader": "^0.8.5",
     "http-server": "^0.8.0",
     "img-loader": "^1.2.0",
     "node-sass": "^3.2.0",
