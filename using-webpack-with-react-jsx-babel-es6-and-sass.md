@@ -111,3 +111,4 @@ module.exports = {
 - http://babeljs.io/blog/2015/06/07/react-on-es6-plus/
 - https://medium.com/@dan_abramov/how-to-use-classes-and-sleep-at-night-9af8de78ccb4#.yj1nha4nq
 - https://github.com/krasimir/react-webpack-starter
+- http://jamesknelson.com/webpack-made-simple-build-es6-less-with-autorefresh-in-26-lines/
