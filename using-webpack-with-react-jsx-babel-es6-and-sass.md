@@ -107,3 +107,6 @@ module.exports = {
 - https://www.twilio.com/blog/2015/08/setting-up-react-for-es6-with-webpack-and-babel-2.html
 - http://jslog.com/2014/10/02/react-with-webpack-part-1/
 - http://babeljs.io/blog/2015/10/29/6.0.0/
+- http://babeljs.io/blog/2015/06/07/react-on-es6-plus/
+- https://medium.com/@dan_abramov/how-to-use-classes-and-sleep-at-night-9af8de78ccb4#.yj1nha4nq
+- https://github.com/krasimir/react-webpack-starter
