@@ -34,3 +34,4 @@ Promise.resolve(/*...*/)
 #### References:
 - http://ricostacruz.com/cheatsheets/es6.html
 - https://babeljs.io/docs/learn-es2015/
+- https://ponyfoo.com/articles/es6
