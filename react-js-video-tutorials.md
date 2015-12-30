@@ -6,7 +6,10 @@
 - 常见问题的页面
 - 可以加入我们的[微信群](http://qianxueseng.com/2015/10/how-to-start/)
 
-## 模块一，React入门，用React实现百度首页
+## 模块一，Webpack, props 和 state
+
+### 例子
+- 用React实现百度首页
 
 ### 笔记链接
 - [linting-react-with-eslint-and-atom](./linting-react-with-eslint-and-atom)
