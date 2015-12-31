@@ -62,13 +62,13 @@
 
 ### 大纲
 - 为什么和展示最终产品
+- 一切都是列表 everything is a list
 - 起始代码
 ```
 git clone https://github.com/qianxueseng-com/react-jsx-es6-babel6-sass-images-boilerplate react-moments
 ```
 - 只用HTML实现一个朋友圈的更新
 - 使用media object并简单介绍
-- 一切都是列表 everything is a list
 - 用一个component实现
 - 用多个component实现
 - 使用array, dummy array, dummy array with data
