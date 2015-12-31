@@ -66,5 +66,5 @@
 ```
 git clone https://github.com/qianxueseng-com/react-jsx-es6-babel6-sass-images-boilerplate react-moments
 ```
-- 只用HTML实现一个更新
+- 只用HTML实现一个朋友圈的更新
 
