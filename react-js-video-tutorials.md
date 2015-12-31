@@ -71,11 +71,9 @@ git clone https://github.com/qianxueseng-com/react-jsx-es6-babel6-sass-images-bo
 - 用一个component实现
 - 用多个component实现
 - 使用array, dummy array, dummy array with data
-- what if the prop data is incomplete
-- use defaultProps
-- use PropTypes
-- explain key
-- summary
+- 解释key
+- 当数据不全的时候，需要使用PropTypes或者defaultProps
+- 总结
 
 ### References:
 - http://jasonjl.me/blog/2015/04/18/rendering-list-of-elements-in-react-with-jsx/
