@@ -77,3 +77,6 @@ git clone https://github.com/qianxueseng-com/react-jsx-es6-babel6-sass-images-bo
 - explain key
 - summary
 
+### References:
+- http://jasonjl.me/blog/2015/04/18/rendering-list-of-elements-in-react-with-jsx/
+- http://blog.arkency.com/2014/10/react-dot-js-and-dynamic-children-why-the-keys-are-important/
