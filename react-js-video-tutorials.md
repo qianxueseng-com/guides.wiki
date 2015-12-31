@@ -53,7 +53,7 @@
 ## 模块二，propTypes, defaultProps, list of components
 
 ### 例子
-- 实现朋友圈
+- 实现简单版的朋友圈
 
 ### 目的
 - 多个components
