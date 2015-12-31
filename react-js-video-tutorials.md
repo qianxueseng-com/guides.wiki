@@ -41,10 +41,6 @@
   - 错误的做法，直接去拿value
   - 画一个示意图
   - 正确的做法，input在onChange的时候改变state
-- 用3个component
-  - 把变量保持在root component
-  - 通过把function传给child component来实现
-- 可选：用propTypes和defaultProps
 - 总结
 
 ### 更多读物
@@ -52,3 +48,23 @@
 - [React on ES6](http://babeljs.io/blog/2015/06/07/react-on-es6-plus/)
 - [Refactoring React Components to ES6 Classes
 ](http://www.newmediacampaigns.com/blog/refactoring-react-components-to-es6-classes)
+
+
+## 模块二，propTypes, defaultProps, list of components
+
+### 例子
+- 实现朋友圈
+
+### 目的
+- 多个components
+- propTypes
+- defaultProps
+
+### 大纲
+- 为什么和展示最终产品
+- 起始代码
+```
+git clone https://github.com/qianxueseng-com/react-jsx-es6-babel6-sass-images-boilerplate react-moments
+```
+- 只用HTML实现一个更新
+
