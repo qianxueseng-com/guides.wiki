@@ -7,7 +7,8 @@ git status
 git checkout -b 'new-branch'
 git add .
 git commit
-git push origin master
+git push origin master  
+
 -------------
 ## 例子（老鸟请无视）
 
@@ -21,7 +22,8 @@ git push origin master
 
 ![图repo-link](http://ww2.sinaimg.cn/bmiddle/620c3f42jw1f12q1pti5gj20s4072dhs.jpg)  
 
-- 还有一种用法就是直接点网站上的笔的图标，编辑--复制。。。。由于这个是using git，所以你们不能到这里就不看了哈>_<，如果你不嫌麻烦，你甚至可以就到这里了，然后把写好的代码再粘贴回去以后就ok，别问我怎么知道的。。。  
+- 还有一种用法就是直接点网站上的笔的图标，编辑--复制。。。。  
+由于这个是using git，所以你们不能到这里就不看了哈>_<，如果你不嫌麻烦，你甚至可以就到这里了，然后把写好的代码再粘贴回去以后就ok，别问我怎么知道的。。。  
   ![图pen](http://ww2.sinaimg.cn/bmiddle/620c3f42jw1f12q2xcnskj208n01sglk.jpg)  
 - 至于仓库，就是放代码的页面。  
         用习惯了大家就会习惯都不说仓库了，至少给我的感觉是low（大雾）。
@@ -59,7 +61,7 @@ git push origin master
                 atom .
             就会在atom左侧发现img文件夹的内容了，不用在打开atom，然后open folder了，很方便有木有！！  
 ### 提交（pull request）  
-在我们编辑好README.md之后，我们准备提交了。  
+- 在我们编辑好README.md之后，我们准备提交了。  
             首先，我们需要先查看我们提交文件的状态，避免重复提交以及其他问题。
                 git status，如果之前提交过，会在git中提示，这里我们默认为从未提交过
             之后，我们需要创建新的分支（先不要问为什么，先这样做就是了）
@@ -75,7 +77,7 @@ git push origin master
             最后，我们提交
                  git push origin
 ### 补充
-提交成功之后，我们可以进行creat new pull reuqest,或者我们可以对文件继续进行修改。如果涉及到冲突，需要在提交直线先pull request。  
+- 提交成功之后，我们可以进行creat new pull reuqest,或者我们可以对文件继续进行修改。如果涉及到冲突，需要在提交直线先pull request。  
 
 ### p.s.
- 当你看到这里，你肯定已经能成功提交101-clickable-grid项目了，所以，之后不懂的其他问题，你可以参考有关资料进行学习。前端路漫漫，**谷歌是你永远的选择**，加油！
+- 当你看到这里，你肯定已经能成功提交101-clickable-grid项目了，所以，之后不懂的其他问题，你可以参考有关资料进行学习。前端路漫漫，**谷歌是你永远的选择**，加油！
