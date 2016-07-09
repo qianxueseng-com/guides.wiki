@@ -4,3 +4,7 @@
 ```
 npm install npm -g
 ```
+
+第一步，只用nodejs实现一个简单的服务器
+
+第二步，用express来实现同样的服务器
