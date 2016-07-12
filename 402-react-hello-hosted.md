@@ -1,4 +1,4 @@
-## 部署一个React counter
+## 部署一个React hello
 
 ## 课前要求
 - 基本的javascript知识
