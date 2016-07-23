@@ -1,7 +1,7 @@
 # 部署一个react hello，用Facebook官方的生成器
 
 # 课前要求
-- 安装node 4.*版本
+- 安装node 4.*版本，一定要是4.0以上
 ```
 node -v
 ```
