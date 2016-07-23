@@ -22,7 +22,7 @@ npm install -g leancloud-cli
 # 安装工具并用工具来生成代码
 ```
 npm install -g create-react-app
-403-react-hello-plus
+create-react-app 403-react-hello-plus
 ```
 
 # 修改下
