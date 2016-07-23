@@ -1,0 +1,31 @@
+# 部署一个react hello，用Facebook官方的生成器
+
+# 课前要求
+- 安装node 4.*版本
+- 安装最新的npm版本
+
+# 要点
+- 用Facebook官方生成器生成应用
+- 部署到服务器上
+
+# 安装工具并用工具来生成代码
+```
+npm install -g create-react-app
+403-react-hello-plus
+```
+
+# 修改下
+```
+npm run start
+```
+
+# 生成production的文件
+```
+npm run build
+```
+
+# 然后部署到leancloud
+
+
+# Refs
+- https://facebook.github.io/react/blog/2016/07/22/create-apps-with-no-configuration.html
