@@ -28,7 +28,7 @@ create-react-app 403-react-hello-plus
 
 # 修改下
 ```
-npm run start
+npm run start-react
 ```
 
 # 生成production的文件
