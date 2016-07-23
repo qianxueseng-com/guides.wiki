@@ -2,7 +2,17 @@
 
 # 课前要求
 - 安装node 4.*版本
+```
+node -v
+```
 - 安装最新的npm版本
+```
+npm -v
+```
+- 安装leancloud的命令行工具
+```
+npm install -g leancloud-cli
+```
 
 # 要点
 - 用Facebook官方生成器生成应用
